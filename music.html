@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Player</title>
+  <link rel="stylesheet" href="music.css" />
+</head>
+<body>
+  <div class="music-player">
+    <div class="track-info">
+      <img src="a.webp" alt="Album Art" id="track-art" height="200px" width="200px" />
+      <h2 id="track-title">Song Title</h2>
+      <h3 id="track-artist">Artist Name</h3>
+    </div>
+<audio src="song.mp3"></audio>
+
+    <div class="controls">
+      <button onclick="prevTrack()">⏮️</button>
+      <button onclick="togglePlay()">▶️/⏸️</button>
+      <button onclick="nextTrack()">⏭️</button>
+    </div>
+
+    <input type="range" id="progress-bar" value="0" />
+    <input type="range" id="volume-control" min="0" max="1" step="0.01" value="1" />
+
+    <ul id="playlist">
+      <li onclick="selectTrack(0)">Song 1</li>
+      <li onclick="selectTrack(1)">Song 2</li>
+    </ul>
+  </div>
+
+  <script src="music.js"></script>
+</body>
+</html>

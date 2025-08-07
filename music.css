@@ -1,0 +1,48 @@
+body {
+  background-color: greenyellow;
+  font-family: Arial, sans-serif;
+}
+
+.music-player {
+  width: 320px;
+  margin: 50px auto;
+  text-align: center;
+  background: #222;
+  color: blueviolet;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.track-info img {
+  border-radius: 10px;
+}
+
+.controls button {
+  font-size: 24px;
+  margin: 10px;
+  background: none;
+  border: none;
+  color: blueviolet;
+  cursor: pointer;
+}
+
+#progress-bar,
+#volume-control {
+  width: 100%;
+  margin: 10px 0;
+}
+
+#playlist {
+  list-style: none;
+  padding: 0;
+}
+
+#playlist li {
+  cursor: pointer;
+  padding: 5px;
+  color: white;
+}
+
+#playlist li:hover {
+  background-color: #444;
+}
